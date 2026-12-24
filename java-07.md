@@ -2,9 +2,9 @@
 
 ## Rasti im
 
-P7-646
+P7-308
 
-GitHub: gresabajrami
+GitHub: gresabajramiAAB
 
 Rasti 2 – Pa vende
 
@@ -16,7 +16,7 @@ Kur një udhëtim ka 0 vende të lira, përdoruesi nuk duhet të mund të kërko
 
 Përditësova `aplikacioni/schema.sql` që emrat e kolonave të përputhen me strukturën e dokumentuar të databazës: `mberritja` dhe `vende_lira` në vend të `destinacioni` dhe `vende`. Shtova gjithashtu kolonën `shofer_id`. Ky ndryshim përditësoi skemën në repository; nuk ekzekutova SQL dhe nuk ndryshova databazën.
 
-Udhëzimi për kodin tim P7-646 jep Gjakovë, orën 10:20, 2 vende dhe orën e re 10:25. Në aplikacionin që testova, lista aktuale kishte Prishtinë (08:00, 2 vende), Fushë Kosovë (08:15, 1 vend) dhe Lipjan (07:45, 0 vende). Nuk i ndryshova këto të dhëna; provat më poshtë dokumentojnë vlerat që pashë realisht.
+Udhëzimi për kodin P7-646 (llogaria ime e parë, gresabajrami) jep Gjakovë, orën 10:20, 2 vende dhe orën e re 10:25. Në aplikacionin që testova, lista aktuale kishte Prishtinë (08:00, 2 vende), Fushë Kosovë (08:15, 1 vend) dhe Lipjan (07:45, 0 vende). Nuk i ndryshova këto të dhëna; provat më poshtë dokumentojnë vlerat që pashë realisht.
 
 ## Dy probleme
 
@@ -59,6 +59,6 @@ Përdora AI për të kuptuar dallimet mes skemës SQL dhe strukturës së databa
 
 ## Versionet
 
-Para: https://github.com/gresabajrami/rideshare-mobile/commit/454c8fa0b47cabe43d6e8fabcd4fd95c47f1d2fb
+Para: https://github.com/gresabajramiAAB/rideshare-mobile/commit/454c8fa0b47cabe43d6e8fabcd4fd95c47f1d2fb
 
-Pas: https://github.com/gresabajrami/rideshare-mobile/commit/b55b1e8c1e18cc902f1a6e09e9155df64feed1f7
+Pas: https://github.com/gresabajramiAAB/rideshare-mobile/commit/b55b1e8c1e18cc902f1a6e09e9155df64feed1f7
